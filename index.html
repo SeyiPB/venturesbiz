@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VenturesBiz — Intelligent AI Automation for Modern Businesses</title>
+    <meta name="description"
+        content="VenturesBiz brings AI automation to your fingertips. Streamline tasks, accelerate growth, and build smarter systems with our intelligent automation solutions." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="logo.png" />
+</head>
+
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="logo.png" alt="VenturesBiz" class="logo-icon-img" />
+                <span>Ventures AI</span>
+            </a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#services">Services</a>
+                <a href="#process">Process</a>
+                <a href="#case-studies">Case Studies</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <a href="javascript:void(0)" class="btn-primary nav-cta" onclick="openLeadModal()">
+                <span>Book a Call</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="#faq">FAQ</a>
+        <a href="javascript:void(0)" class="btn-primary" onclick="openLeadModal()"><span>Book a Call</span></a>
+    </div>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <canvas id="particles-canvas"></canvas>
+            <div class="hero-glow-1"></div>
+            <div class="hero-glow-2"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                ✦ &nbsp;Now Powered by Advanced AI Models
+            </div>
+            <h1 class="hero-title">
+                Intelligent Automation<br />for <span class="gradient-text">Modern Businesses.</span>
+            </h1>
+            <p class="hero-subtitle">
+                VenturesBiz brings AI automation to your fingertips — streamline tasks, accelerate growth, and build
+                smarter systems that scale.
+            </p>
+            <div class="hero-ctas">
+                <a href="javascript:void(0)" class="btn-primary" onclick="openLeadModal()">
+                    <span>Get in Touch</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#services" class="btn-secondary">
+                    <span>View Services</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 9l6 6 6-6" />
+                    </svg>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== MARQUEE ========== -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <span>Workflow Automation</span>
+            <span>✦</span>
+            <span>AI Assistants</span>
+            <span>✦</span>
+            <span>Sales & Marketing</span>
+            <span>✦</span>
+            <span>Custom AI Projects</span>
+            <span>✦</span>
+            <span>Data Analytics</span>
+            <span>✦</span>
+            <span>Lead Generation</span>
+            <span>✦</span>
+            <span>Process Optimization</span>
+            <span>✦</span>
+            <!-- Duplicate for loop -->
+            <span>Workflow Automation</span>
+            <span>✦</span>
+            <span>AI Assistants</span>
+            <span>✦</span>
+            <span>Sales & Marketing</span>
+            <span>✦</span>
+            <span>Custom AI Projects</span>
+            <span>✦</span>
+            <span>Data Analytics</span>
+            <span>✦</span>
+            <span>Lead Generation</span>
+            <span>✦</span>
+            <span>Process Optimization</span>
+            <span>✦</span>
+        </div>
+    </div>
+
+    <!-- ========== SERVICES ========== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge">Our Services</div>
+                <h2 class="section-title">AI Solutions That Take Your<br />Business to the Next Level</h2>
+                <p class="section-subtitle">We design, develop, and implement automation tools that help you work
+                    smarter, not harder.</p>
+            </div>
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card reveal reveal-delay-1">
+                    <div class="service-card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+                            stroke="url(#svcGrad1)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <defs>
+                                <linearGradient id="svcGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#a855f7" />
+                                    <stop offset="100%" stop-color="#d4a053" />
+                                </linearGradient>
+                            </defs>
+                            <path d="M21 2v6h-6" />
+                            <path d="M3 12a9 9 0 0 1 15-6.7L21 8" />
+                            <path d="M3 22v-6h6" />
+                            <path d="M21 12a9 9 0 0 1-15 6.7L3 16" />
+                        </svg></div>
+                    <h3>Workflow Automation</h3>
+                    <p>We help you streamline internal operations by automating manual workflows like data entry,
+                        reporting, and approval chains — saving time and cutting down errors.</p>
+                    <div class="service-tags">
+                        <span>Internal Task Bots</span>
+                        <span>100+ Automations</span>
+                        <span>AI Assistant</span>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="service-card reveal reveal-delay-2">
+                    <div class="service-card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+                            stroke="url(#svcGrad2)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <defs>
+                                <linearGradient id="svcGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#a855f7" />
+                                    <stop offset="100%" stop-color="#d4a053" />
+                                </linearGradient>
+                            </defs>
+                            <rect x="3" y="11" width="18" height="10" rx="2" />
+                            <circle cx="12" cy="5" r="2" />
+                            <path d="M12 7v4" />
+                            <line x1="8" y1="16" x2="8" y2="16" />
+                            <line x1="16" y1="16" x2="16" y2="16" />
+                            <circle cx="8" cy="16" r="1" fill="url(#svcGrad2)" />
+                            <circle cx="16" cy="16" r="1" fill="url(#svcGrad2)" />
+                        </svg></div>
+                    <h3>AI Assistants</h3>
+                    <p>From managing calendars to drafting emails and summarizing meetings, our AI assistants work
+                        around the clock to keep your business running smarter and faster.</p>
+                    <div class="service-tags">
+                        <span>Summaries</span>
+                        <span>Scheduling</span>
+                        <span>Smart Replies</span>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="service-card reveal reveal-delay-3">
+                    <div class="service-card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+                            stroke="url(#svcGrad3)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <defs>
+                                <linearGradient id="svcGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#a855f7" />
+                                    <stop offset="100%" stop-color="#d4a053" />
+                                </linearGradient>
+                            </defs>
+                            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+                            <polyline points="16 7 22 7 22 13" />
+                        </svg></div>
+                    <h3>Sales & Marketing Automation</h3>
+                    <p>AI tools for lead generation, personalized outreach, and automated content creation that scales
+                        your sales efforts and builds stronger brand presence.</p>
+                    <div class="service-tags">
+                        <span>Leads</span>
+                        <span>Content</span>
+                        <span>Social Posts</span>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="service-card reveal reveal-delay-4">
+                    <div class="service-card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+                            stroke="url(#svcGrad4)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <defs>
+                                <linearGradient id="svcGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#a855f7" />
+                                    <stop offset="100%" stop-color="#d4a053" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="12" cy="12" r="3" />
+                            <path
+                                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                        </svg></div>
+                    <h3>Custom AI Projects</h3>
+                    <p>Whether you're starting from scratch or enhancing an existing system, we offer strategic
+                        consulting and develop custom AI projects aligned with your unique goals.</p>
+                    <div class="service-tags">
+                        <span>Strategy</span>
+                        <span>Custom AI</span>
+                        <span>Consulting</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROCESS ========== -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge">Our Process</div>
+                <h2 class="section-title">Our Simple, Smart, and<br />Scalable Process</h2>
+                <p class="section-subtitle">We design, develop, and implement automation tools that help you work
+                    smarter, not harder.</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step reveal reveal-delay-1">
+                    <div class="process-step-number">Step 1</div>
+                    <div class="process-step-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="url(#procGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <defs>
+                                <linearGradient id="procGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#a855f7" />
+                                    <stop offset="100%" stop-color="#d4a053" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="11" cy="11" r="8" />
+                            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                        </svg></div>
+                    <h3>Smart Analyzing</h3>
+                    <p>We assess your needs and identify AI solutions to streamline workflows and improve efficiency.
+                    </p>
+                </div>
+                <div class="process-step reveal reveal-delay-2">
+                    <div class="process-step-number">Step 2</div>
+                    <div class="process-step-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="url(#procGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="16 18 22 12 16 6" />
+                            <polyline points="8 6 2 12 8 18" />
+                        </svg></div>
+                    <h3>AI Development</h3>
+                    <p>Our team builds intelligent automation systems tailored to your business processes.</p>
+                </div>
+                <div class="process-step reveal reveal-delay-3">
+                    <div class="process-step-number">Step 3</div>
+                    <div class="process-step-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="url(#procGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                        </svg></div>
+                    <h3>Seamless Integration</h3>
+                    <p>We smoothly integrate AI solutions into your existing infrastructure with minimal disruption.</p>
+                </div>
+                <div class="process-step reveal reveal-delay-4">
+                    <div class="process-step-number">Step 4</div>
+                    <div class="process-step-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="url(#procGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12a9 9 0 1 1-9-9" />
+                            <path d="M21 3v9h-9" />
+                        </svg></div>
+                    <h3>Continuous Optimization</h3>
+                    <p>We refine performance, analyze insights, and enhance automation for long-term growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CASE STUDIES ========== -->
+    <section class="cases" id="cases">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge">Case Studies</div>
+                <h2 class="section-title">See How Smart AI Automation<br />Transforms Businesses</h2>
+                <p class="section-subtitle">See how AI automation streamlines operations, boosts productivity, and
+                    drives growth.</p>
+            </div>
+        </div>
+        <div class="container">
+            <div class="cases-scroll">
+                <!-- Case 1 -->
+                <div class="case-card reveal reveal-delay-1">
+                    <blockquote>"AI-driven forecasting cut inventory waste by 40% for TrailForge"</blockquote>
+                    <p class="case-description">TrailForge, a suitcase brand, faced stock issues and inefficiencies. Our
+                        AI forecasting optimized inventory and production cycles, helping them save costs and deliver
+                        faster.</p>
+                    <div class="case-metrics">
+                        <div class="case-metric">
+                            <div class="metric-value">40%</div>
+                            <div class="metric-label">Less Inventory Waste</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="metric-value">35%</div>
+                            <div class="metric-label">Faster Production</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="metric-value">20%</div>
+                            <div class="metric-label">More Accurate Forecasting</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="metric-value">25%</div>
+                            <div class="metric-label">Faster Fulfillment</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Case 2 -->
+                <div class="case-card reveal reveal-delay-2">
+                    <blockquote>"AI-powered workflows reduced error rate by 80% in daily operations"</blockquote>
+                    <p class="case-description">MedixChain, a healthcare logistics company, was dealing with frequent
+                        data errors and delays. We introduced AI validation and live tracking to improve accuracy and
+                        speed.</p>
+                    <div class="case-metrics">
+                        <div class="case-metric">
+                            <div class="metric-value">80%</div>
+                            <div class="metric-label">Error Reduction</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="metric-value">90%</div>
+                            <div class="metric-label">Data Accuracy</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="metric-value">30%</div>
+                            <div class="metric-label">Faster Delivery</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="metric-value">60+</div>
+                            <div class="metric-label">Hours Saved</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Case 3 -->
+                <div class="case-card reveal reveal-delay-3">
+                    <blockquote>"Automating 50% of operations saved 20% in costs within 2 months"</blockquote>
+                    <p class="case-description">FinSolve, a financial services firm, was overloaded with repetitive
+                        admin tasks. By automating internal workflows and integrating data systems, they streamlined
+                        operations.</p>
+                    <div class="case-metrics">
+                        <div class="case-metric">
+                            <div class="metric-value">50%</div>
+                            <div class="metric-label">Operations Automated</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="metric-value">20%</div>
+                            <div class="metric-label">Cost Reduction</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="metric-value">70+</div>
+                            <div class="metric-label">Hours Saved/Month</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="metric-value">2x</div>
+                            <div class="metric-label">Faster Onboarding</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Case 4 -->
+                <div class="case-card reveal reveal-delay-4">
+                    <blockquote>"AI integration helped ScaleByte close 3x more deals in less time"</blockquote>
+                    <p class="case-description">ScaleByte's sales team struggled with follow-up delays. Our AI sales
+                        assistant automated outreach, lead scoring, and CRM updates — resulting in faster responses.</p>
+                    <div class="case-metrics">
+                        <div class="case-metric">
+                            <div class="metric-value">3x</div>
+                            <div class="metric-label">More Deals</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="metric-value">40%</div>
+                            <div class="metric-label">Faster Responses</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="metric-value">95%</div>
+                            <div class="metric-label">Lead Accuracy</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="metric-value">✓</div>
+                            <div class="metric-label">CRM Fully Synced</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BENEFITS ========== -->
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge">Benefits</div>
+                <h2 class="section-title">The Key Benefits of AI for<br />Your Business Growth</h2>
+                <p class="section-subtitle">Discover how AI automation enhances efficiency, reduces costs, and drives
+                    business growth.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card reveal reveal-delay-1">
+                    <div class="benefit-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="url(#benGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <defs>
+                                <linearGradient id="benGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#a855f7" />
+                                    <stop offset="100%" stop-color="#d4a053" />
+                                </linearGradient>
+                            </defs>
+                            <path
+                                d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                            <path
+                                d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                            <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 3 0 3 0" />
+                            <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-3 0-3" />
+                        </svg></div>
+                    <h3>Increased Productivity</h3>
+                    <p>Gain actionable insights with AI-driven analytics to improve decision-making and strategy.</p>
+                </div>
+                <div class="benefit-card reveal reveal-delay-2">
+                    <div class="benefit-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="url(#benGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                        </svg></div>
+                    <h3>Better Customer Experience</h3>
+                    <p>Personalized AI interactions improve response times, customer engagement, and satisfaction.</p>
+                </div>
+                <div class="benefit-card reveal reveal-delay-3">
+                    <div class="benefit-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="url(#benGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <polyline points="12 6 12 12 16 14" />
+                        </svg></div>
+                    <h3>24/7 Availability</h3>
+                    <p>AI-powered systems operate around the clock, ensuring seamless support without downtime.</p>
+                </div>
+                <div class="benefit-card reveal reveal-delay-1">
+                    <div class="benefit-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="url(#benGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="12" y1="1" x2="12" y2="23" />
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                        </svg></div>
+                    <h3>Cost Reduction</h3>
+                    <p>AI automation minimizes manual work, cuts operational costs, and optimizes resource allocation.
+                    </p>
+                </div>
+                <div class="benefit-card reveal reveal-delay-2">
+                    <div class="benefit-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="url(#benGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 21H4a1 1 0 0 1-1-1V3" />
+                            <path d="M7 14l4-4 4 4 6-6" />
+                        </svg></div>
+                    <h3>Data-Driven Insights</h3>
+                    <p>Leverage AI to analyze vast data sets, identify trends, and make smarter business decisions.</p>
+                </div>
+                <div class="benefit-card reveal reveal-delay-3">
+                    <div class="benefit-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="url(#benGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+                            <polyline points="16 7 22 7 22 13" />
+                        </svg></div>
+                    <h3>Scalability & Growth</h3>
+                    <p>AI adapts to your business needs, allowing you to scale efficiently without increasing costs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge">Testimonials</div>
+                <h2 class="section-title">Why Businesses Love<br />Our AI Solutions</h2>
+                <p class="section-subtitle">Real businesses, real results with AI automation.</p>
+            </div>
+        </div>
+        <div class="container">
+            <div class="testimonials-track">
+                <div class="testimonial-card reveal reveal-delay-1">
+                    <div class="testimonial-stars"><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053"
+                            stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053" stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053" stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053" stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053" stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg></div>
+                    <blockquote>"AI automation transformed our operations by eliminating repetitive tasks and improving
+                        efficiency. Scaling our workflow has never been easier!"</blockquote>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">JC</div>
+                        <div>
+                            <div class="testimonial-name">James Carter</div>
+                            <div class="testimonial-role">CEO at TechFlow Solutions</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-2">
+                    <div class="testimonial-stars"><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053"
+                            stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053" stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053" stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053" stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053" stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg></div>
+                    <blockquote>"With AI, we cut manual work and improved accuracy. Our team now focuses on high-impact
+                        tasks while automation handles the rest!"</blockquote>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SM</div>
+                        <div>
+                            <div class="testimonial-name">Sophia Martinez</div>
+                            <div class="testimonial-role">Operations Manager at NexaCorp</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-3">
+                    <div class="testimonial-stars"><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053"
+                            stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053" stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053" stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053" stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053" stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg></div>
+                    <blockquote>"AI-driven insights doubled our sales efficiency. We now engage leads at the right time
+                        with smarter, data-backed decisions!"</blockquote>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">DR</div>
+                        <div>
+                            <div class="testimonial-name">David Reynolds</div>
+                            <div class="testimonial-role">Head of Sales at GrowthPeak</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-4">
+                    <div class="testimonial-stars"><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053"
+                            stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053" stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053" stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053" stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d4a053" stroke="none">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg></div>
+                    <blockquote>"Customer support is now seamless. Our response time improved drastically, and
+                        satisfaction levels are at an all-time high thanks to VenturesBiz."</blockquote>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">EW</div>
+                        <div>
+                            <div class="testimonial-name">Emily Wong</div>
+                            <div class="testimonial-role">Customer Success Lead at SupportHive</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge">FAQs</div>
+                <h2 class="section-title">We've Got the Answers<br />You're Looking For</h2>
+                <p class="section-subtitle">Quick answers to your AI automation questions.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item reveal reveal-delay-1">
+                    <button class="faq-question">
+                        How can AI automation help my business?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">AI automation reduces manual tasks, speeds up workflows, improves
+                            accuracy, and frees your team to focus on what matters most — strategy and growth. Whether
+                            it's customer support, data processing, or lead management, AI handles the repetitive work
+                            so you can scale faster.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal reveal-delay-2">
+                    <button class="faq-question">
+                        Is AI automation difficult to integrate?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Not at all. Our team ensures seamless integration with your
+                            existing tools and infrastructure. We handle the technical setup, so you experience minimal
+                            disruption while getting maximum results from day one.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal reveal-delay-3">
+                    <button class="faq-question">
+                        What industries can benefit from AI automation?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">AI automation benefits virtually every industry — from healthcare
+                            and finance to e-commerce, logistics, and professional services. Any business with
+                            repetitive tasks, data-heavy processes, or customer-facing operations can see significant
+                            improvements.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal reveal-delay-4">
+                    <button class="faq-question">
+                        Do I need technical knowledge to use AI automation?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">No. Our solutions are designed to be user-friendly and intuitive.
+                            We provide full onboarding, training, and ongoing support so your team can leverage AI
+                            confidently — no coding or technical expertise required.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        What kind of support do you offer?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">We offer tiered support based on your plan — from email and chat
+                            support on our Starter plan to 24/7 VIP support with a dedicated AI consultant on our
+                            Enterprise plan. All plans include onboarding assistance and regular check-ins.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section class="cta-section" id="cta">
+        <div class="container">
+            <div class="cta-content reveal">
+                <h2 class="section-title">Let AI do the Work so you<br />can <span class="gradient-text">Scale
+                        Faster</span></h2>
+                <p class="section-subtitle">Book a Call Today and Start Automating</p>
+                <a href="javascript:void(0)" class="btn-primary" onclick="openLeadModal()">
+                    <span>Book a Free Call</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <img src="logo.png" alt="VenturesBiz" class="logo-icon-img" />
+                        <span>Ventures AI</span>
+                    </a>
+                    <p>VenturesBiz — Automate Smarter, Optimize Faster, and Grow Stronger.</p>
+                    <form class="newsletter-form" id="footerNewsletterForm">
+                        <input type="email" id="footer-newsletter-email" placeholder="Enter your email"
+                            aria-label="Email for newsletter" required />
+                        <button type="submit" id="footerSubscribeBtn">Subscribe</button>
+                    </form>
+                    <p class="footer-subscribe-msg" id="footerSubscribeMsg" style="display:none;"></p>
+                </div>
+                <div class="footer-column">
+                    <h4>Links</h4>
+                    <a href="#services">Services</a>
+                    <a href="#process">Process</a>
+                    <a href="#cases">Case Studies</a>
+                    <a href="#benefits">Benefits</a>
+                </div>
+
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 VenturesBiz. All rights reserved.</span>
+                <div class="footer-socials">
+                    <a href="https://www.tiktok.com/@smartai44" target="_blank" rel="noopener" aria-label="TikTok">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== LEAD GEN MODAL ========== -->
+    <div class="modal-overlay" id="leadModal">
+        <div class="modal">
+            <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#modalGrad)"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <defs>
+                            <linearGradient id="modalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#a855f7" />
+                                <stop offset="100%" stop-color="#d4a053" />
+                            </linearGradient>
+                        </defs>
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                </div>
+                <h3>Book a Free Call</h3>
+                <p>Fill out the form below and we'll schedule a free consultation to discuss how AI automation can
+                    transform your business.</p>
+            </div>
+            <form id="leadForm" class="modal-form">
+                <div class="form-group">
+                    <label for="lead-name">Full Name <span class="required">*</span></label>
+                    <input type="text" id="lead-name" name="name" placeholder="John Doe" required />
+                </div>
+                <div class="form-group">
+                    <label for="lead-email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="lead-email" name="email" placeholder="john@company.com" required />
+                </div>
+                <div class="form-group">
+                    <label for="lead-phone">Phone Number</label>
+                    <input type="tel" id="lead-phone" name="phone" placeholder="+1 (555) 000-0000" />
+                </div>
+                <div class="form-group">
+                    <label for="lead-business">Business Name</label>
+                    <input type="text" id="lead-business" name="business" placeholder="Your Company" />
+                </div>
+                <button type="submit" class="btn-primary modal-submit" id="leadSubmitBtn">
+                    <span>Submit &amp; Book Call</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </button>
+            </form>
+            <div class="modal-success" id="modalSuccess" style="display:none;">
+                <div class="success-icon">✓</div>
+                <h3>Thank You!</h3>
+                <p>Your information has been received. We'll reach out within 24 hours to schedule your free
+                    consultation.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== NEWSLETTER POPUP ========== -->
+    <div class="newsletter-overlay" id="newsletterPopup">
+        <div class="newsletter-modal">
+            <button class="modal-close" id="newsletterClose" aria-label="Close">&times;</button>
+            <div class="newsletter-popup-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none"
+                    stroke="url(#nlGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <defs>
+                        <linearGradient id="nlGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#a855f7" />
+                            <stop offset="100%" stop-color="#d4a053" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                </svg></div>
+            <h3>Stay Ahead with AI</h3>
+            <p>Get exclusive AI automation tips, case studies, and industry insights delivered to your inbox.</p>
+            <form id="newsletterPopupForm" class="newsletter-popup-form">
+                <input type="email" id="popup-newsletter-email" placeholder="Enter your email" required />
+                <button type="submit" class="btn-primary newsletter-popup-btn" id="popupSubscribeBtn">
+                    <span>Subscribe Now</span>
+                </button>
+            </form>
+            <p class="newsletter-popup-msg" id="popupSubscribeMsg" style="display:none;"></p>
+            <span class="newsletter-popup-note">No spam, unsubscribe anytime.</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

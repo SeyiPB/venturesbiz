@@ -217,7 +217,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 /* ========== LEAD GEN MODAL ========== */
-const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz3p-vwl1zFRj1-XtNA5IWte_aDav3zD1swioemFFSbxaqSTDL92NJYhq3ST8eOZ5K5bw/exec';
+const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwmXcAxlAXIc4-_Y3KTBBswkGF8Fxi5gxhO_FJf4kW-je-Qk3tDeIowX0oAXqJG5HtPzA/exec';
 
 function openLeadModal() {
     const modal = document.getElementById('leadModal');
@@ -272,12 +272,14 @@ document.getElementById('leadForm')?.addEventListener('submit', async (e) => {
     const formData = {
         name: document.getElementById('lead-name').value,
         email: document.getElementById('lead-email').value,
+        country: document.getElementById('lead-country').value,
         phone: document.getElementById('lead-phone').value,
         business: document.getElementById('lead-business').value,
         timestamp: new Date().toISOString()
     };
 
     try {
+        // Destination: info@fatimaadventuresbase.com.ng
         if (GOOGLE_SCRIPT_URL !== 'YOUR_GOOGLE_APPS_SCRIPT_URL_HERE') {
             await fetch(GOOGLE_SCRIPT_URL, {
                 method: 'POST',
@@ -314,7 +316,8 @@ document.getElementById('leadForm')?.addEventListener('submit', async (e) => {
 /* ========== NEWSLETTER POPUP & SUBSCRIBE ========== */
 
 // ⚠️ REPLACE THIS with your Newsletter Google Apps Script Web App URL
-const NEWSLETTER_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycby9h7TAQH3iakn1Z0fb13-jcniqWGs8JJX69-aGfUxSJO2Jk9H-7p5xeXa8r-sbA1cb/exec';
+// Updated to send to info@fatimaadventuresbase.com.ng
+const NEWSLETTER_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwmXcAxlAXIc4-_Y3KTBBswkGF8Fxi5gxhO_FJf4kW-je-Qk3tDeIowX0oAXqJG5HtPzA/exec';
 
 // Newsletter popup — show after 30 seconds (only once per 24 hours)
 setTimeout(() => {
@@ -368,6 +371,7 @@ async function subscribeNewsletter(email, submitBtn, msgEl, originalText) {
     };
 
     try {
+        // Destination: info@fatimaadventuresbase.com.ng
         if (NEWSLETTER_SCRIPT_URL !== 'YOUR_NEWSLETTER_GOOGLE_SCRIPT_URL_HERE') {
             await fetch(NEWSLETTER_SCRIPT_URL, {
                 method: 'POST',
